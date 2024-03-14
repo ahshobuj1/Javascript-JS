@@ -1,7 +1,5 @@
-const container = document.querySelector(`.container`);
 const form = document.querySelector(`form`);
 const formInput = document.querySelector(`#input_todo`);
-const todoButton = document.querySelector(`.btn`);
 const todoList = document.querySelector(`.list`);
 const message = document.querySelector(`.todo_message`);
 
@@ -75,7 +73,7 @@ const addForm = (event) => {
     localStorage.setItem(`myTodo`, JSON.stringify(store));
 };
 
-//* todo loaded from localStorage
+//*! todo loaded from localStorage
 
 const loadFromLocalStorage = () => {
     const getTodo = addTodoLocalStorage();

@@ -1,5 +1,7 @@
 {
     "recommendations": [
-        "sumitsaha.learn-with-sumit-theme"
+        "myml.vscode-markdown-plantuml-preview",
+        "esbenp.prettier-vscode",
+        "jebbs.plantuml"
     ]
 }
